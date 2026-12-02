@@ -1,0 +1,6 @@
+export const experience = [
+  { company: 'Prudent Technologies', role: 'Data Analyst & Gen AI Specialist', period: 'Jan 2025 – Present', location: 'Hyderabad (Onsite)', points: ['RAG chatbot (PermitPros) with Azure OpenAI, FastAPI, Tavily, HuggingFace','LLM automation workflows via REST and webhooks; n8n orchestration','Multi-tenant FastAPI/Supabase backend (Iris); KIMS bed-occupancy forecasting','Whisper/TTS voice AI; multilingual pest detection (finalist, 900+ global teams)','Customer 360 analytics in Power BI; Dell Learning search tuning (Coveo)'] },
+  { company: 'CodeSizzler', role: 'BI Consultant & AI Engineer', period: 'Jan 2024 – Dec 2024', location: 'Onsite', points: ['Led AI, BI and cloud analytics delivery','Automation-enabled data pipelines and analytics workflows'] },
+  { company: 'CodeSizzler', role: 'Business Intelligence Consultant', period: 'Jan 2023 – Dec 2023', location: 'Hybrid', points: ['Power BI dashboards with advanced DAX','SQL data models; query performance improved by 40%'] },
+  { company: 'CodeSizzler', role: 'Product Management Intern', period: 'Sep 2022 – Dec 2022', location: 'Salem, Tamil Nadu (Hybrid)', points: ['Market research, competitor analysis, roadmap and sprint support'] },
+]
